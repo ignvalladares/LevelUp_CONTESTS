@@ -1,9 +1,8 @@
-package com.example.level_up
+package com.example.level_up.viewmodel
 
 import com.example.level_up.data.model.Pedido
 import com.example.level_up.data.model.Producto
 import com.example.level_up.data.repository.PedidoRepository
-import com.example.level_up.viewmodel.PedidoViewModel
 import com.example.level_up.data.model.PedidoEstado
 import com.example.level_up.data.model.PedidoConItems
 import io.mockk.coVerify
@@ -66,7 +65,7 @@ class PedidoViewModelTest {
 
         val vm = PedidoViewModel(repo)
         val pedido =
-            Pedido(1L, 0L, 10000.0, "Casa", com.example.level_up.data.model.PedidoEstado.PENDIENTE)
+            Pedido(1L, 0L, 10000.0, "Casa", PedidoEstado.PENDIENTE)
 
         vm.avanzarEstado(pedido)
 
