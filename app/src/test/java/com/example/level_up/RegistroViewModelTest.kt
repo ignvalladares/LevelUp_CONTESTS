@@ -2,12 +2,14 @@ package com.example.level_up
 
 import com.example.level_up.data.repository.AuthRepository
 import com.example.level_up.ui.login.RegistroViewModel
-import org.junit.jupiter.api.Assertions.*
 import org.junit.jupiter.api.Test
 import io.mockk.every
 import io.mockk.mockk
+import junit.framework.TestCase.assertFalse
+import junit.framework.TestCase.assertNotNull
+import junit.framework.TestCase.assertNull
 
-class RegistroViewModelTest {
+class   RegistroViewModelTest {
 
     @Test
     fun `submit falla si usuario vacio`() {
