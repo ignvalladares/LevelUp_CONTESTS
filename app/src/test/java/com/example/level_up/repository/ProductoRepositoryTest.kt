@@ -1,4 +1,4 @@
-package com.example.level_up
+package com.example.level_up.repository
 
 import com.example.level_up.data.dao.ProductoDao
 import com.example.level_up.data.model.Producto

@@ -1,4 +1,4 @@
-package com.example.level_up
+package com.example.level_up.viewmodel
 
 import com.example.level_up.data.repository.AuthRepository
 import com.example.level_up.ui.login.RegistroViewModel
